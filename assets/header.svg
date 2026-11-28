@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2027"/><stop offset=".5" stop-color="#203a43"/><stop offset="1" stop-color="#2c5364"/></linearGradient>
+<clipPath id="c0"><rect x="428" y="190" height="40" width="0"><animate attributeName="width" values="0;343;343;0;0" keyTimes="0;0.120;0.230;0.250;1" dur="12s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c1"><rect x="395" y="190" height="40" width="0"><animate attributeName="width" values="0;0;409;409;0;0" keyTimes="0;0.250;0.370;0.480;0.500;1" dur="12s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c2"><rect x="382" y="190" height="40" width="0"><animate attributeName="width" values="0;0;436;436;0;0" keyTimes="0;0.500;0.620;0.730;0.750;1" dur="12s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c3"><rect x="343" y="190" height="40" width="0"><animate attributeName="width" values="0;0;515;515;0" keyTimes="0;0.750;0.870;0.980;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+<style>
+.title{font:700 56px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#fff}
+.sub{font:500 22px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#cfe3ec;letter-spacing:1px}
+.type{font:500 22px 'Fira Code','Courier New',monospace;fill:#7fd3ff}
+.fade{animation:fade 1.2s ease-out both}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+</style>
+</defs>
+<path d="M0 0H1200V240C1000 300 800 200 600 250S200 300 0 240Z" fill="url(#g)"/>
+<path d="M0 260C200 230 400 300 600 270S1000 230 1200 270V300H0Z" fill="#2c5364" opacity=".35"/>
+<g class="fade">
+<text x="600" y="105" text-anchor="middle" class="title">Hi, I'm Kabir 👋</text>
+<text x="600" y="150" text-anchor="middle" class="sub">Full Stack Developer • Data &amp; ML Enthusiast</text>
+</g>
+<text x="428" y="218" clip-path="url(#c0)" class="type">Building things that stick</text><text x="395" y="218" clip-path="url(#c1)" class="type">Next.js • TypeScript • Supabase</text><text x="382" y="218" clip-path="url(#c2)" class="type">Python • Forecasting • PostgreSQL</text><text x="343" y="218" clip-path="url(#c3)" class="type">Shipping real sites for real businesses</text>
+</svg>

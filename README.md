@@ -1,14 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Hi%2C%20I'm%20Kabir%20%F0%9F%91%8B&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Data%20%26%20ML%20Enthusiast&descAlignY=60&descSize=18" width="100%" />
+<img src="assets/header.svg" width="100%" alt="Hi, I'm Kabir" />
 
-<a href="https://kabirbisanal.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=2C9FD6&center=true&vCenter=true&width=600&lines=Building+things+that+stick;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Supabase;Python+%E2%80%A2+Forecasting+%E2%80%A2+PostgreSQL;Shipping+real+sites+for+real+businesses" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<a href="https://kabirbisanal.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" /></a>
+<a href="https://kabirbisanal.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/kabir-bisanal-638ba7276/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:kabirbisanal01@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Kabir-Bisanal&style=for-the-badge&color=2c5364&label=Profile+Views" />
@@ -127,6 +121,6 @@
 
 <h3>💬 Let's build something together — I'm open to freelance work and internships!</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" />
 
 </div>
